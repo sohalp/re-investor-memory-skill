@@ -4,6 +4,8 @@ An AI skill for audit-ready, plain-text real estate bookkeeping and property man
 
 Everything lives in Markdown files with YAML frontmatter — human-readable, git-friendly, and portable. No database, no proprietary app.
 
+My agents use it every day, and I no longer need to pay for QuickBooks.
+
 ## What it does
 
 - **Receipt ingestion** — extract date, amount, vendor, and Schedule E category from receipt scans; file the transaction and link it to property and vendor
@@ -18,7 +20,7 @@ Everything lives in Markdown files with YAML frontmatter — human-readable, git
 **Claude Code:** copy this repository's folder into `~/.claude/skills/okf-real-estate-ledger/`
 
 ```bash
-git clone https://github.com/paulsohal1981/re-investor-memory-skill.git ~/.claude/skills/okf-real-estate-ledger
+git clone https://github.com/sohalp/re-investor-memory-skill.git ~/.claude/skills/okf-real-estate-ledger
 ```
 
 **Claude Desktop / Cowork:** download the repo and add the skill folder via Settings → Skills (or present the packaged `.skill` file to Claude and click Save skill).
